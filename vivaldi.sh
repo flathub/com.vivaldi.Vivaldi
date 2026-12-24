@@ -61,6 +61,11 @@ if [ -n "$OS_RELEASE_FILE" ]; then
   done < "$OS_RELEASE_FILE"
 fi
 
+## Symlink icons folder, so that PWA's .desktop files can correctly reference them
+if [ ! -e "$XDG_DATA_HOME/icons" ] ; then
+  ln -sf "../../../../.local/share/icons" "$XDG_DATA_HOME/icons"
+fi
+
 ## In cases where $ID and $VERSION_ID are not set provide sensible defaults
 [ -z "${ID:-}" ] && ID=linux
 [ -z "${VERSION_ID:-}" ] && VERSION_ID="$(uname -r | tr -cd 'A-Za-z0-9._-' | tr 'A-Z' 'a-z')"
