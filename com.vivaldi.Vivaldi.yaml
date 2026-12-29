@@ -91,8 +91,8 @@ modules:
         done
     sources:
       - type: file
-        url: https://downloads.vivaldi.com/stable/vivaldi-stable_8.3.4191.64-1_amd64.deb
-        sha256: 850289c2fa3c353207f3ff4effcb88de7cde4e3134c329d2adcd1c2546d9b1a3
+        url: https://downloads.vivaldi.com/stable/vivaldi-stable_8.3.4191.69-1_amd64.deb
+        sha256: b305e65f99434d574e2b5856d2b70e5edd3111a92bcf8d111537dd8f25e7f830
         dest-filename: vivaldi.deb
         only-arches: [x86_64]
         x-checker-data:
@@ -100,8 +100,8 @@ modules:
           url: https://vivaldi.com/download/vivaldi-stable_amd64.deb
           pattern: https://downloads.vivaldi.com/stable/vivaldi-stable_([0-9.]+)-1_amd64.deb
       - type: file
-        url: https://downloads.vivaldi.com/stable/vivaldi-stable_8.3.4191.64-1_arm64.deb
-        sha256: 978dbaf17cd40628b7f22916053ab9a8e779f47f9adc767870fa2b49092bc34f
+        url: https://downloads.vivaldi.com/stable/vivaldi-stable_8.3.4191.69-1_arm64.deb
+        sha256: 75f7861a9d960c2c551a3ed8767980d98a696a603fd6270e72ff9582cfa279c6
         dest-filename: vivaldi.deb
         only-arches: [aarch64]
         x-checker-data:
